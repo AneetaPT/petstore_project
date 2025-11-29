@@ -1,0 +1,595 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 948607000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:11:57.181Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2414780600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 302011200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1000100,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2107140300,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Bulldog\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Bulldog\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 2109290000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:02.983Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1640521000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 192105100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2101017500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Poodle\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Poodle\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 835604700,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:09.031Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1531560600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;4",
+        "after": [
+          {
+            "result": {
+              "duration": 208725900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2110579500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Dalmation\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Dalmation\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 827628900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:13.722Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1427738500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 16,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;5",
+        "after": [
+          {
+            "result": {
+              "duration": 189996500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2093598500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Golden Retriever\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Golden Retriever\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 823631500,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:18.264Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1594115500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 17,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;6",
+        "after": [
+          {
+            "result": {
+              "duration": 191969100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2086385300,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Labrador Retriever\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Labrador Retriever\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 921093800,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:22.964Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1665931800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 18,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;7",
+        "after": [
+          {
+            "result": {
+              "duration": 221126700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2095669000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Chihuahua\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Chihuahua\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 817303900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-11-24T10:12:27.872Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1542315000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 19,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;8",
+        "after": [
+          {
+            "result": {
+              "duration": 196999900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2180880600,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Beagle\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Beagle\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Verify Dog Product Names",
+    "description": "",
+    "id": "verify-dog-product-names",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/DogVerifyNames.feature",
+    "tags": []
+  }
+]
