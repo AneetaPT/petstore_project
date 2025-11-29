@@ -63,7 +63,7 @@ public class Dtc3_RemoveItemFromCart extends report{
                 s.takess("Dtc3_RemoveItemFromCart"+string);
        			logger.log(LogStatus.FAIL, "removed "+ string+" failed");
        			System.out.println("screenshot taken successfully");
-                
+       			throw e;
             }
 	}
 	

@@ -62,7 +62,7 @@ public class Dtc2_AddToCart extends report{
 		   
 		 } catch (AssertionError e) {
 		        System.out.println("Assertion failed for cart page URL check: " + e.getMessage());
-		        
+		        throw e;
 		    }
 		 
 		 boolean present = dogsproduct.isItemPresent(string);
@@ -78,7 +78,7 @@ public class Dtc2_AddToCart extends report{
 		        s.takess("Dtc2_AddToCart"+string);
 	 			logger.log(LogStatus.FAIL, string+" not found ");
 	 			System.out.println("screenshot taken successfully");
-		        
+	 			throw e;
 		    }
          
          int qty = dogsproduct.getQuantityForItem(string);
@@ -90,7 +90,7 @@ public class Dtc2_AddToCart extends report{
              s.takess("Dtc2_AddToCart"+string);
  			logger.log(LogStatus.FAIL, string+" quantity error ");
  			System.out.println("screenshot taken successfully");
-            
+ 			throw e;
          }
 	}
 

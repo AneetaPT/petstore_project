@@ -59,7 +59,7 @@ public void if_the_item_is_out_of_stock_user_should_not_be_able_to_do_checkout(S
         s.takess("Dtc5_checkout"+string);
 			logger.log(LogStatus.FAIL, string+"checkout not failed ");
 			System.out.println("screenshot taken successfully");
-       
+			throw e;
     }
 
 }

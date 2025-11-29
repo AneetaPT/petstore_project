@@ -62,7 +62,7 @@ public void the_quantity_of_should_be(String string, String string2) throws IOEx
          s.takess("Dtc4_UpdateCart"+string);
 			logger.log(LogStatus.FAIL, string+" not found ");
 			System.out.println("screenshot taken successfully");
-        
+			throw e;
      }
 }
 

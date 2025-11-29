@@ -53,7 +53,7 @@ public class Dtc1_VerifyNames extends report{
 			s.takess("Dtc1_VerifyNames_"+string);
 			logger.log(LogStatus.FAIL, string+" not found ");
 			System.out.println("screenshot taken successfully");
-			
+			throw e;
 		}
 		
 }
