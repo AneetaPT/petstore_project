@@ -39,4 +39,16 @@ public class HomePage {
 
 		driver.findElement(By.xpath("//*[@id=\"SidebarContent\"]/a[2]/img")).click();
 	}
+	public void clickBirds()
+	{
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//*[@id=\"SidebarContent\"]/a[5]/img")));
+
+		driver.findElement(By.xpath("//*[@id=\"SidebarContent\"]/a[5]/img")).click();
+	}
+	public void clickCats()
+	{
+        wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//*[@id=\"SidebarContent\"]/a[3]/img")));
+
+		driver.findElement(By.xpath("//*[@id=\"SidebarContent\"]/a[3]/img")).click();
+	}
 }

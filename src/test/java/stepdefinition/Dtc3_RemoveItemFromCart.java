@@ -10,23 +10,24 @@ import com.relevantcodes.extentreports.LogStatus;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import pageobjects.DogsPage;
-import pageobjects.DogsProductPage;
+import io.qameta.allure.Allure;
+import pageobjects.productsSelection;
+import pageobjects.utilities;
 import pageobjects.HomePage;
 import utilities.report;
 import utilities.screenshots;
 
 public class Dtc3_RemoveItemFromCart extends report{
 	public HomePage home;
-	public DogsPage dogspage;
-	public DogsProductPage dogsproduct;
+	public productsSelection dogspage;
+	public utilities dogsproduct;
 	 screenshots s=new screenshots(Hooks.driver);
 
 	public Dtc3_RemoveItemFromCart()
 	{
 		this.home=new HomePage(Hooks.driver);
-		this.dogspage=new DogsPage(Hooks.driver);
-		this.dogsproduct=new DogsProductPage(Hooks.driver);
+		this.dogspage=new productsSelection(Hooks.driver);
+		this.dogsproduct=new utilities(Hooks.driver);
 
 	}
 	@Given("I am on the Dogs category page to remove items")
@@ -59,10 +60,12 @@ public class Dtc3_RemoveItemFromCart extends report{
                 boolean present = dogsproduct.isItemPresent(string);
     	        assertFalse(present);
                 logger.log(LogStatus.PASS, "removed "+ string+" successfully");
+                Allure.step("tc3 passed");
             } catch (AssertionError e) {
                 s.takess("Dtc3_RemoveItemFromCart"+string);
        			logger.log(LogStatus.FAIL, "removed "+ string+" failed");
        			System.out.println("screenshot taken successfully");
+    			Allure.addAttachment("Screenshot take succesfully", e.getMessage());
        			throw e;
             }
 	}

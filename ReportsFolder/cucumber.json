@@ -1,0 +1,1799 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 1052373200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Birds category page",
+            "match": {
+              "location": "stepdefinition.Btc6_VerifyNames.i_am_on_the_Birds_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:30.600Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2944453400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "Verify expected birds product exists in the list",
+        "description": "",
+        "id": "verify-birds-product-names;verify-expected-birds-product-exists-in-the-list;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 428360000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1004200,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all birds product names",
+            "match": {
+              "location": "stepdefinition.Btc6_VerifyNames.i_fetch_all_birds_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 47001000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Amazon Parrot\" should be present in birds page",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Amazon Parrot\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Btc6_VerifyNames.the_product_should_be_present_in_birds_page(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@birdsnames"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 910474000,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Birds category page",
+            "match": {
+              "location": "stepdefinition.Btc6_VerifyNames.i_am_on_the_Birds_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:35.273Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2271743600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Verify expected birds product exists in the list",
+        "description": "",
+        "id": "verify-birds-product-names;verify-expected-birds-product-exists-in-the-list;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 173726700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1005500,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all birds product names",
+            "match": {
+              "location": "stepdefinition.Btc6_VerifyNames.i_fetch_all_birds_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 45994500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Finch\" should be present in birds page",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Finch\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Btc6_VerifyNames.the_product_should_be_present_in_birds_page(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@birdsnames"
+          }
+        ]
+      }
+    ],
+    "name": "Verify birds Product Names",
+    "description": "",
+    "id": "verify-birds-product-names",
+    "keyword": "Feature",
+    "uri": "file:features/Birds/BirdsVerifyNames.feature",
+    "tags": [
+      {
+        "name": "@birdsnames",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 911597200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Cats category page",
+            "match": {
+              "location": "stepdefinition.Ctc7_VerifyNames.i_am_on_the_Cats_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:38.702Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1887803200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "Verify expected cats product exists in the list",
+        "description": "",
+        "id": "verify-cats-product-names;verify-expected-cats-product-exists-in-the-list;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 273736400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 999000,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all cats product names",
+            "match": {
+              "location": "stepdefinition.Ctc7_VerifyNames.i_fetch_all_cats_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 41000900,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Manx\" should be present in cats",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Manx\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Ctc7_VerifyNames.the_product_should_be_present_in_cats(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@catsnames"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 966630200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Cats category page",
+            "match": {
+              "location": "stepdefinition.Ctc7_VerifyNames.i_am_on_the_Cats_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:41.838Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2069350900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Verify expected cats product exists in the list",
+        "description": "",
+        "id": "verify-cats-product-names;verify-expected-cats-product-exists-in-the-list;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 179999400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1003800,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all cats product names",
+            "match": {
+              "location": "stepdefinition.Ctc7_VerifyNames.i_fetch_all_cats_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 41286200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Persian\" should be present in cats",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Persian\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Ctc7_VerifyNames.the_product_should_be_present_in_cats(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@catsnames"
+          }
+        ]
+      }
+    ],
+    "name": "Verify Cats Product Names",
+    "description": "",
+    "id": "verify-cats-product-names",
+    "keyword": "Feature",
+    "uri": "file:features/Cats/CatsVerifyNames.feature",
+    "tags": [
+      {
+        "name": "@catsnames",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [0e0cdf30a91c02f3b19e678a8799937a, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 13092, ms:edgeOptions: {debuggerAddress: localhost:51576}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51576/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 0e0cdf30a91c02f3b19e678a8799937a\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc2_AddToCart.i_am_on_the_Catalog_page(Dtc2_AddToCart.java:42)\r\n\tat ✽.I am on the Catalog page(file:///C:/selenium/petstore_project/features/Dogs/DogAddToCart.feature:5)\r\n",
+              "duration": 3623732000,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "I am on the Catalog page",
+            "match": {
+              "location": "stepdefinition.Dtc2_AddToCart.i_am_on_the_Catalog_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:45.116Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1909911100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Add specified item (productId + itemId) to cart",
+        "description": "",
+        "id": "add-specific-item-by-productid-and-itemid;add-specified-item-(productid-+-itemid)-to-cart;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 101995900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "I open product with productId \"K9-PO-02\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-PO-02\"",
+                  "offset": 30
+                }
+              ],
+              "location": "stepdefinition.Dtc2_AddToCart.i_open_product_with_productId(java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "I add the item with itemId \"EST-8\" to cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-8\"",
+                  "offset": 27
+                }
+              ],
+              "location": "stepdefinition.Dtc2_AddToCart.i_add_the_item_with_itemId_to_cart(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "the cart should contain the item \"EST-8\" with quantity is 1",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-8\"",
+                  "offset": 33
+                }
+              ],
+              "location": "stepdefinition.Dtc2_AddToCart.the_cart_should_contain_the_item_with_quantity_is_1(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@addtocart"
+          }
+        ]
+      }
+    ],
+    "name": "Add specific item by productId and itemId",
+    "description": "",
+    "id": "add-specific-item-by-productid-and-itemid",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/DogAddToCart.feature",
+    "tags": [
+      {
+        "name": "@addtocart",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [9e6c7dece9ba75a60766c10681ed5b8b, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 12716, ms:edgeOptions: {debuggerAddress: localhost:51606}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51606/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 9e6c7dece9ba75a60766c10681ed5b8b\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc3_RemoveItemFromCart.i_am_on_the_Dogs_category_page_to_remove_items(Dtc3_RemoveItemFromCart.java:37)\r\n\tat ✽.I am on the Dogs category page to remove items(file:///C:/selenium/petstore_project/features/Dogs/DogRemoveItemFromCart.feature:5)\r\n",
+              "duration": 2759626700,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page to remove items",
+            "match": {
+              "location": "stepdefinition.Dtc3_RemoveItemFromCart.i_am_on_the_Dogs_category_page_to_remove_items()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:50.791Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1926650500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 7,
+        "name": "Remove a product from the cart",
+        "description": "",
+        "id": "remove-an-item-from-the-cart;remove-a-product-from-the-cart",
+        "after": [
+          {
+            "result": {
+              "duration": 118440000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 8,
+            "name": "I add product \"K9-BD-01\" item \"EST-6\" to the cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-BD-01\"",
+                  "offset": 14
+                },
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 30
+                }
+              ],
+              "location": "stepdefinition.Dtc3_RemoveItemFromCart.i_add_product_item_to_the_cart(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 999900,
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "I remove item \"EST-6\" from the cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 14
+                }
+              ],
+              "location": "stepdefinition.Dtc3_RemoveItemFromCart.i_remove_item_from_the_cart(java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "the item \"EST-6\" should no longer be present in the cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 9
+                }
+              ],
+              "location": "stepdefinition.Dtc3_RemoveItemFromCart.the_item_should_no_longer_be_present_in_the_cart(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@remove"
+          }
+        ]
+      }
+    ],
+    "name": "Remove an item from the cart",
+    "description": "",
+    "id": "remove-an-item-from-the-cart",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/DogRemoveItemFromCart.feature",
+    "tags": [
+      {
+        "name": "@remove",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [d509901ce9dcdf79ac2424edf3842517, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 6324, ms:edgeOptions: {debuggerAddress: localhost:51632}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51632/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: d509901ce9dcdf79ac2424edf3842517\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc4_UpdateCart.i_am_on_the_Dogs_category_page_to_update_cart(Dtc4_UpdateCart.java:37)\r\n\tat ✽.I am on the Dogs category page to update cart(file:///C:/selenium/petstore_project/features/Dogs/DogUpdateCart.feature:5)\r\n",
+              "duration": 2660723000,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page to update cart",
+            "match": {
+              "location": "stepdefinition.Dtc4_UpdateCart.i_am_on_the_Dogs_category_page_to_update_cart()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:58:55.625Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1824478600,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "Update cart with valid quantities",
+        "description": "",
+        "id": "update-cart-functionality;update-cart-with-valid-quantities;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 117022400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1000200,
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "I add the product with productId \"K9-BD-01\" and itemId \"EST-6\" to the cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-BD-01\"",
+                  "offset": 33
+                },
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 55
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.i_add_the_product_with_productId_and_itemId_to_the_cart(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 999100,
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "I change the quantity of \"EST-6\" to \"2\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 25
+                },
+                {
+                  "val": "\"2\"",
+                  "offset": 36
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.i_change_the_quantity_of_to(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "the quantity of \"EST-6\" should be \"2\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 16
+                },
+                {
+                  "val": "\"2\"",
+                  "offset": 34
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.the_quantity_of_should_be(java.lang.String,java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@update"
+          },
+          {
+            "name": "@validUpdate"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.WebDriverException: target frame detached\n  (failed to check if window was closed: disconnected: Unable to receive message from renderer)\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [415aafb6c558110f772dcdb15368f5bb, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 756, ms:edgeOptions: {debuggerAddress: localhost:51657}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51657/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 415aafb6c558110f772dcdb15368f5bb\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc4_UpdateCart.i_am_on_the_Dogs_category_page_to_update_cart(Dtc4_UpdateCart.java:37)\r\n\tat ✽.I am on the Dogs category page to update cart(file:///C:/selenium/petstore_project/features/Dogs/DogUpdateCart.feature:5)\r\n",
+              "duration": 2097115700,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page to update cart",
+            "match": {
+              "location": "stepdefinition.Dtc4_UpdateCart.i_am_on_the_Dogs_category_page_to_update_cart()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:00.259Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1909065900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 16,
+        "name": "Update cart with valid quantities",
+        "description": "",
+        "id": "update-cart-functionality;update-cart-with-valid-quantities;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 167675300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 9,
+            "name": "I add the product with productId \"K9-BD-01\" and itemId \"EST-6\" to the cart",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-BD-01\"",
+                  "offset": 33
+                },
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 55
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.i_add_the_product_with_productId_and_itemId_to_the_cart(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "I change the quantity of \"EST-6\" to \"5\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 25
+                },
+                {
+                  "val": "\"5\"",
+                  "offset": 36
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.i_change_the_quantity_of_to(java.lang.String,java.lang.String)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 1001300,
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "the quantity of \"EST-6\" should be \"5\"",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 16
+                },
+                {
+                  "val": "\"5\"",
+                  "offset": 34
+                }
+              ],
+              "location": "stepdefinition.Dtc4_UpdateCart.the_quantity_of_should_be(java.lang.String,java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@update"
+          },
+          {
+            "name": "@validUpdate"
+          }
+        ]
+      }
+    ],
+    "name": "Update Cart Functionality",
+    "description": "",
+    "id": "update-cart-functionality",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/DogUpdateCart.feature",
+    "tags": [
+      {
+        "name": "@update",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 1053556600,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:04.453Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1878399900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 13,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;2",
+        "after": [
+          {
+            "result": {
+              "duration": 174016300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 2001400,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2077867800,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Bulldog\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Bulldog\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 963265500,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:09.657Z",
+        "before": [
+          {
+            "result": {
+              "duration": 2096339700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 14,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;3",
+        "after": [
+          {
+            "result": {
+              "duration": 172665400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2091464400,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Poodle\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Poodle\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 930959400,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:14.996Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1724650100,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 15,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;4",
+        "after": [
+          {
+            "result": {
+              "duration": 190000300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 1999600,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2087871100,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Dalmation\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Dalmation\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 831019900,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:19.957Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1657672700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 16,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;5",
+        "after": [
+          {
+            "result": {
+              "duration": 159873400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2083002000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Golden Retriever\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Golden Retriever\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 1502918100,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:24.701Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1491195300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 17,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;6",
+        "after": [
+          {
+            "result": {
+              "duration": 188997400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 995400,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2079811500,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Labrador Retriever\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Labrador Retriever\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 856190800,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:29.979Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1510010000,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 18,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;7",
+        "after": [
+          {
+            "result": {
+              "duration": 160999800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "duration": 993700,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2084469200,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "the product \"Chihuahua\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Chihuahua\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      },
+      {
+        "line": 4,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "duration": 996684200,
+              "status": "passed"
+            },
+            "line": 5,
+            "name": "I am on the Dogs category page",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_am_on_the_Dogs_category_page()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:34.604Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1597359700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 19,
+        "name": "Verify expected dog product exists in the list",
+        "description": "",
+        "id": "verify-dog-product-names;verify-expected-dog-product-exists-in-the-list;;8",
+        "after": [
+          {
+            "result": {
+              "duration": 188295700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario Outline",
+        "steps": [
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "I fetch all dog product names",
+            "match": {
+              "location": "stepdefinition.Dtc1_VerifyNames.i_fetch_all_dog_product_names()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: Expected product not found: Beagle expected [true] but found [false]\r\n\tat org.testng.Assert.fail(Assert.java:97)\r\n\tat org.testng.Assert.failNotEquals(Assert.java:969)\r\n\tat org.testng.Assert.assertTrue(Assert.java:43)\r\n\tat stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(Dtc1_VerifyNames.java:49)\r\n\tat ✽.the product \"Beagle\" should be present(file:///C:/selenium/petstore_project/features/Dogs/DogVerifyNames.feature:9)\r\n",
+              "duration": 2167062900,
+              "status": "failed"
+            },
+            "line": 9,
+            "name": "the product \"Beagle\" should be present",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"Beagle\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc1_VerifyNames.the_product_should_be_present(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@names"
+          }
+        ]
+      }
+    ],
+    "name": "Verify Dog Product Names",
+    "description": "",
+    "id": "verify-dog-product-names",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/DogVerifyNames.feature",
+    "tags": [
+      {
+        "name": "@names",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  },
+  {
+    "line": 2,
+    "elements": [
+      {
+        "line": 3,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //*[@id\u003d\"SidebarContent\"]/a[2]/img (tried for 20 second(s) with 500 milliseconds interval)\r\n\tat org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc5_checkout.iam_on_the_Dogs_category_page_to_verify_checkout(Dtc5_checkout.java:39)\r\n\tat ✽.Iam on the Dogs category page to verify checkout(file:///C:/selenium/petstore_project/features/Dogs/Dogcheckout.feature:4)\r\nCaused by: org.openqa.selenium.NoSuchWindowException: no such window: target window already closed\nfrom unknown error: web view not found\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [1c119f92938f4b12bdd071ceeb721c3d, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 6176, ms:edgeOptions: {debuggerAddress: localhost:51868}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51868/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: 1c119f92938f4b12bdd071ceeb721c3d\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc5_checkout.iam_on_the_Dogs_category_page_to_verify_checkout(Dtc5_checkout.java:39)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat io.cucumber.java.Invoker.doInvoke(Invoker.java:66)\r\n\tat io.cucumber.java.Invoker.invoke(Invoker.java:24)\r\n\tat io.cucumber.java.AbstractGlueDefinition.invokeMethod(AbstractGlueDefinition.java:44)\r\n\tat io.cucumber.java.JavaStepDefinition.execute(JavaStepDefinition.java:29)\r\n\tat io.cucumber.core.runner.PickleStepDefinitionMatch.runStep(PickleStepDefinitionMatch.java:63)\r\n\tat io.cucumber.core.runner.TestStep.executeStep(TestStep.java:92)\r\n\tat io.cucumber.core.runner.TestStep.run(TestStep.java:63)\r\n\tat io.cucumber.core.runner.PickleStepTestStep.run(PickleStepTestStep.java:49)\r\n\tat io.cucumber.core.runner.TestCase.run(TestCase.java:98)\r\n\tat io.cucumber.core.runner.Runner.runPickle(Runner.java:71)\r\n\tat io.cucumber.testng.TestNGCucumberRunner.lambda$runScenario$0(TestNGCucumberRunner.java:115)\r\n\tat io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:131)\r\n\tat io.cucumber.testng.TestNGCucumberRunner.runScenario(TestNGCucumberRunner.java:112)\r\n\tat io.cucumber.testng.AbstractTestNGCucumberTests.runScenario(AbstractTestNGCucumberTests.java:31)\r\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\r\n\tat org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:134)\r\n\tat org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:597)\r\n\tat org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)\r\n\tat org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)\r\n\tat org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:816)\r\n\tat org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)\r\n\tat org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)\r\n\tat org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)\r\n\tat java.base/java.util.ArrayList.forEach(ArrayList.java:1596)\r\n\tat org.testng.TestRunner.privateRun(TestRunner.java:766)\r\n\tat org.testng.TestRunner.run(TestRunner.java:587)\r\n\tat org.testng.SuiteRunner.runTest(SuiteRunner.java:384)\r\n\tat org.testng.SuiteRunner.runSequentially(SuiteRunner.java:378)\r\n\tat org.testng.SuiteRunner.privateRun(SuiteRunner.java:337)\r\n\tat org.testng.SuiteRunner.run(SuiteRunner.java:286)\r\n\tat org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)\r\n\tat org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)\r\n\tat org.testng.TestNG.runSuitesSequentially(TestNG.java:1187)\r\n\tat org.testng.TestNG.runSuitesLocally(TestNG.java:1109)\r\n\tat org.testng.TestNG.runSuites(TestNG.java:1039)\r\n\tat org.testng.TestNG.run(TestNG.java:1007)\r\n\tat org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)\r\n\tat org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)\r\n\tat org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)\r\n\tat org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)\r\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)\r\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)\r\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)\r\n",
+              "duration": 21542252500,
+              "status": "failed"
+            },
+            "line": 4,
+            "name": "Iam on the Dogs category page to verify checkout",
+            "match": {
+              "location": "stepdefinition.Dtc5_checkout.iam_on_the_Dogs_category_page_to_verify_checkout()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T10:59:39.569Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1556692900,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "Verify user can checkout instock items from cart",
+        "description": "",
+        "id": "dog-checkout-feature;verify-user-can-checkout-instock-items-from-cart",
+        "after": [
+          {
+            "result": {
+              "duration": 114001200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 999100,
+              "status": "skipped"
+            },
+            "line": 6,
+            "name": "user add product \"K9-BD-01\" itemid \"EST-6\" to cart to check invalid condition",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-BD-01\"",
+                  "offset": 17
+                },
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 35
+                }
+              ],
+              "location": "stepdefinition.Dtc5_checkout.user_add_product_itemid_to_cart_to_check_invalid_condition(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 999600,
+              "status": "skipped"
+            },
+            "line": 7,
+            "name": "if the item \"EST-6\" is out of stock user should not be able to do checkout",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-6\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc5_checkout.if_the_item_is_out_of_stock_user_should_not_be_able_to_do_checkout(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@checkout"
+          }
+        ]
+      },
+      {
+        "line": 3,
+        "name": "",
+        "description": "",
+        "type": "background",
+        "keyword": "Background",
+        "steps": [
+          {
+            "result": {
+              "error_message": "org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: MicrosoftEdge\u003d143.0.3650.66)\nBuild info: version: \u00274.38.0\u0027, revision: \u00276b412e825c*\u0027\nSystem info: os.name: \u0027Windows 10\u0027, os.arch: \u0027amd64\u0027, os.version: \u002710.0\u0027, java.version: \u002721.0.8\u0027\nDriver info: org.openqa.selenium.edge.EdgeDriver\nCommand: [a3361da19de0f99558a700199c61139d, findElement {using\u003dxpath, value\u003d//*[@id\u003d\"SidebarContent\"]/a[2]/img}]\nCapabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 143.0.3650.66, fedcm:accounts: true, goog:processID: 13196, ms:edgeOptions: {debuggerAddress: localhost:51915}, msedge: {msedgedriverVersion: 143.0.3650.66 (507b0dd34c3d..., userDataDir: C:\\Windows\\SystemTemp\\scope...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51915/devtoo..., se:cdpVersion: 143.0.3650.66, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}\nSession ID: a3361da19de0f99558a700199c61139d\r\n\tat java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)\r\n\tat java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)\r\n\tat java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)\r\n\tat org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)\r\n\tat org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)\r\n\tat org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)\r\n\tat org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:557)\r\n\tat org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)\r\n\tat org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:380)\r\n\tat org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:374)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:198)\r\n\tat org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:194)\r\n\tat org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)\r\n\tat pageobjects.HomePage.clickDogs(HomePage.java:38)\r\n\tat stepdefinition.Dtc5_checkout.iam_on_the_Dogs_category_page_to_verify_checkout(Dtc5_checkout.java:39)\r\n\tat ✽.Iam on the Dogs category page to verify checkout(file:///C:/selenium/petstore_project/features/Dogs/Dogcheckout.feature:4)\r\n",
+              "duration": 3686189200,
+              "status": "failed"
+            },
+            "line": 4,
+            "name": "Iam on the Dogs category page to verify checkout",
+            "match": {
+              "location": "stepdefinition.Dtc5_checkout.iam_on_the_Dogs_category_page_to_verify_checkout()"
+            },
+            "keyword": "Given "
+          }
+        ]
+      },
+      {
+        "start_timestamp": "2025-12-09T11:00:02.806Z",
+        "before": [
+          {
+            "result": {
+              "duration": 1477169200,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.beforeScenario()"
+            }
+          }
+        ],
+        "line": 9,
+        "name": "Verify user can checkout instock items from cart",
+        "description": "",
+        "id": "dog-checkout-feature;verify-user-can-checkout-instock-items-from-cart",
+        "after": [
+          {
+            "result": {
+              "duration": 98723500,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.Hooks.afterScenario()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 10,
+            "name": "user add product \"K9-BD-01\" itemid \"EST-7\" to cart to check valid condition",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"K9-BD-01\"",
+                  "offset": 17
+                },
+                {
+                  "val": "\"EST-7\"",
+                  "offset": 35
+                }
+              ],
+              "location": "stepdefinition.Dtc5_checkout.user_add_product_itemid_to_cart_to_check_valid_condition(java.lang.String,java.lang.String)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "status": "skipped"
+            },
+            "line": 11,
+            "name": "if the item \"EST-7\" is in stock user should be able to do checkout",
+            "match": {
+              "arguments": [
+                {
+                  "val": "\"EST-7\"",
+                  "offset": 12
+                }
+              ],
+              "location": "stepdefinition.Dtc5_checkout.if_the_item_is_in_stock_user_should_be_able_to_do_checkout(java.lang.String)"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@checkout"
+          }
+        ]
+      }
+    ],
+    "name": "Dog checkout feature",
+    "description": "",
+    "id": "dog-checkout-feature",
+    "keyword": "Feature",
+    "uri": "file:features/Dogs/Dogcheckout.feature",
+    "tags": [
+      {
+        "name": "@checkout",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]

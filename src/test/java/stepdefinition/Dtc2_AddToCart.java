@@ -11,8 +11,9 @@ import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import pageobjects.DogsPage;
-import pageobjects.DogsProductPage;
+import io.qameta.allure.Allure;
+import pageobjects.productsSelection;
+import pageobjects.utilities;
 import pageobjects.HomePage;
 import utilities.report;
 import utilities.screenshots;
@@ -22,15 +23,15 @@ import java.time.Duration;
 
 public class Dtc2_AddToCart extends report{
 	public HomePage home;
-	public DogsPage dogspage;
-	public DogsProductPage dogsproduct;
+	public productsSelection dogspage;
+	public utilities dogsproduct;
 	 screenshots s=new screenshots(Hooks.driver);
 
 	public Dtc2_AddToCart()
 	{
 		this.home=new HomePage(Hooks.driver);
-		this.dogspage=new DogsPage(Hooks.driver);
-		this.dogsproduct=new DogsProductPage(Hooks.driver);
+		this.dogspage=new productsSelection(Hooks.driver);
+		this.dogsproduct=new utilities(Hooks.driver);
 		
 
 	}
@@ -77,6 +78,7 @@ public class Dtc2_AddToCart extends report{
 		        System.out.println("Assertion failed for item presence: " + e.getMessage());
 		        s.takess("Dtc2_AddToCart"+string);
 	 			logger.log(LogStatus.FAIL, string+" not found ");
+				Allure.addAttachment("Screenshot take succesfully", e.getMessage());
 	 			System.out.println("screenshot taken successfully");
 	 			throw e;
 		    }
@@ -85,11 +87,13 @@ public class Dtc2_AddToCart extends report{
          try {
              assertEquals(qty, 1, "Expected quantity 1 for item " + string + " but found " + qty);
              logger.log(LogStatus.PASS, "verified quantity"+ string);
+             Allure.step("tc2 passed");
          } catch (AssertionError e) {
              System.out.println("Assertion failed for quantity check: " + e.getMessage());
              s.takess("Dtc2_AddToCart"+string);
  			logger.log(LogStatus.FAIL, string+" quantity error ");
  			System.out.println("screenshot taken successfully");
+			Allure.addAttachment("Screenshot take succesfully", e.getMessage());
  			throw e;
          }
 	}

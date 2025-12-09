@@ -9,23 +9,24 @@ import com.relevantcodes.extentreports.LogStatus;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import pageobjects.DogsPage;
-import pageobjects.DogsProductPage;
+import io.qameta.allure.Allure;
+import pageobjects.productsSelection;
+import pageobjects.utilities;
 import pageobjects.HomePage;
 import utilities.report;
 import utilities.screenshots;
 
 public class Dtc4_UpdateCart extends report {
 	public HomePage home;
-	public DogsPage dogspage;
-	public DogsProductPage dogsproduct;
+	public productsSelection dogspage;
+	public utilities dogsproduct;
 	 screenshots s=new screenshots(Hooks.driver);
 
 	public Dtc4_UpdateCart()
 	{
 		this.home=new HomePage(Hooks.driver);
-		this.dogspage=new DogsPage(Hooks.driver);
-		this.dogsproduct=new DogsProductPage(Hooks.driver);
+		this.dogspage=new productsSelection(Hooks.driver);
+		this.dogsproduct=new utilities(Hooks.driver);
 
 	}
 
@@ -57,11 +58,13 @@ public void the_quantity_of_should_be(String string, String string2) throws IOEx
      try {
          assertEquals(String.valueOf(qty), string2);
          logger.log(LogStatus.PASS, "verified quantity"+ string);
+         Allure.step("tc4 passed");
      } catch (AssertionError e) {
          System.out.println("Assertion failed for quantity check: " + e.getMessage());
          s.takess("Dtc4_UpdateCart"+string);
 			logger.log(LogStatus.FAIL, string+" not found ");
 			System.out.println("screenshot taken successfully");
+			Allure.addAttachment("Screenshot take succesfully", e.getMessage());
 			throw e;
      }
 }
